@@ -51,4 +51,6 @@ client = Client({
 * [Sorting Results](https://github.com/SphereMall/Python-MS-SDK/wiki/5.-Sorting-Results)
 * [Counting Results](https://github.com/SphereMall/Python-MS-SDK/wiki/6.-Counting-Results)
 * [Product Resource](https://github.com/SphereMall/Python-MS-SDK/wiki/7.-Product-Resource)
-  * [Get full](https://github.com/SphereMall/Python-MS-SDK/wiki/7.1.-Get-full)
+  * [Get full](https://github.com/SphereMall/Python-MS-SDK/wiki/7.2.-Full-Resource)
+  * [Get attributes](https://github.com/SphereMall/Python-MS-SDK/wiki/7.1.-Get-attributes)
+* [Documents Resource](https://github.com/SphereMall/Python-MS-SDK/wiki/8.-Documents-Resource)
