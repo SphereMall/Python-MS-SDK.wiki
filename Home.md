@@ -21,11 +21,16 @@ myvenv\Scripts\activate
 ```
 pip3 install Python-MS-SDK
 ```
+For update to new version
+```
+pip3 install Python-MS-SDK==<version>
+```
 
 **Step: 3**: Import the package
 ```python
 from ms_sdk import Client
 ```
+
 ## Instantiating the SDK Client:
 
 Pass in the configuration to the client:
