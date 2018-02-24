@@ -2,8 +2,8 @@
 Official Python SDK for integrating with **SphereMall Product**.
 [Official documentation](https://spheremall.atlassian.net/wiki/spaces/MIC/pages)
 
-#### Version 0.8.5
-[Changelog 0.8.5](https://github.com/SphereMall/Python-MS-SDK/wiki/0.-SDK-Changelogs)
+#### Version 0.8.6
+[Changelog 0.8.6](https://github.com/SphereMall/Python-MS-SDK/wiki/0.-SDK-Changelogs)
 #### Supported microservices
 * Gateway 1.1.1
 * Products 1.1.0
@@ -23,7 +23,7 @@ pip3 install Python-MS-SDK
 ```
 For update to new version
 ```
-pip3 install Python-MS-SDK==<version>
+pip3 install --upgrade Python-MS-SDK
 ```
 
 **Step: 3**: Import the package
